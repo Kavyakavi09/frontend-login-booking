@@ -28,6 +28,18 @@ Other commands:
 | `npm run preview` | Serves the production build locally |
 | `npm run lint` | Lints `src` with oxlint, including the React hooks rules |
 
+### Deploy (Netlify)
+
+[`netlify.toml`](netlify.toml) holds all the settings Netlify needs:
+- build command `npm run build`
+- publish folder `dist`
+- Node 20
+- a redirect so deep links and page refreshes (e.g. `/bookings/availability`) load the app instead of a 404
+
+To deploy:
+1. In Netlify, choose **Add new site → Import an existing project → GitHub**.
+2. Pick this repository. Netlify reads the settings from `netlify.toml`, so you don't need to fill anything in.
+
 ---
 
 ## 2. Demo values

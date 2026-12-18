@@ -1,0 +1,21 @@
+# Netlify build settings (picked up automatically when the repo is connected).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Single-page app: send every route (e.g. /bookings/availability) to index.html
+# so React Router can render it. Without this, refreshing or opening a deep
+# link returns Netlify's 404 page.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Hashed build assets never change, so let browsers cache them for a year.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
