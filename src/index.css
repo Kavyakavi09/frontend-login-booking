@@ -1,0 +1,175 @@
+@import '@fontsource/geist/400.css';
+@import '@fontsource/geist/500.css';
+@import '@fontsource/geist/600.css';
+@import '@fontsource/geist/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/manrope/400.css';
+@import '@fontsource/manrope/500.css';
+@import '@fontsource/manrope/600.css';
+@import '@fontsource/figtree/400.css';
+@import '@fontsource/figtree/600.css';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/600.css';
+@import '@fontsource/urbanist/400.css';
+@import '@fontsource/urbanist/600.css';
+@import 'tailwindcss';
+
+/* Design tokens taken from the Figma file's variables */
+@theme {
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-geist: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-inter: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-manrope: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  /* Landing — Lo-Fi (Dummy) greys */
+  --color-lofi-bg: #fafafa;
+  --color-lofi-nav: #f5f5f5;
+  --color-lofi-logo: #bfbfbf;
+  --color-lofi-image: #d9d9d9;
+  --color-lofi-border: #b3b3b3;
+  --color-lofi-faint: #8c8c8c;
+  --color-lofi-muted: #737373;
+  --color-lofi-button: #4d4d4d;
+  --color-lofi-heading: #333333;
+  --color-lofi-dark: #1e1e1e;
+
+  /* Dashboard (Bookings) palette */
+  --color-ink-strong: #18171d;
+  --color-sidebar: #f5f6f9;
+  --color-chip: #f5f6f9;
+  --color-danger: #e5484d;
+  --color-danger-strong: #d94848;
+  --color-live: #be2828;
+  --color-success: #2e9260;
+  --color-warning: #b06810;
+
+  --color-text-primary: #353241;
+  --color-text-secondary: #5f5f69;
+  --color-text-tertiary: #6c6c77;
+  --color-text-inverse: #ffffff;
+
+  --color-border-default: #e2e0e6;
+  --color-border-subtle: #f0eeeb;
+
+  --color-surface-raised: #ffffff;
+  --color-surface-base: #f1f0ec;
+  --color-action-secondary: #fafaf8;
+
+  --color-ink: #18171d;
+  --color-ink-digit: #17171c;
+  --color-disabled-bg: #e5e5e8;
+  --color-disabled-text: #a6a6ad;
+  --color-error: #db332e;
+  --color-brand: #592eff;
+
+  /* Dashboard — extra text, border and surface steps */
+  --color-text-muted: #8a8a96;
+  --color-text-faint: #bebdc4;
+  --color-text-placeholder: #a09fa8;
+  --color-text-hint: #73737a;
+  --color-border-warm: #e6e3de;
+  --color-border-control: #d8d5cf;
+  --color-surface-muted: #f3f2f0;
+  --color-surface-hover: #f9f8f7;
+  --color-disabled-surface: #eceae7;
+  --color-action-secondary-hover: #f3f3f0;
+  --color-placeholder: #d9d9d9;
+  --color-avatar-dark: #2b2b2b;
+  --color-chrome-dot: #d1d1d1;
+  --color-button-muted: #8a8a94;
+  --color-suggestion: #f2f2f5;
+  --color-suggestion-hover: #e8e8ec;
+
+  /* Dark cards (hero, next call) */
+  --color-on-dark: #c8c7d0;
+  --color-on-dark-subtle: #aaa8b4;
+  --color-on-dark-muted: #9695a0;
+  --color-surface-dark-raised: #2e2d34;
+
+  /* Status */
+  --color-ink-hover: #2c2b33;
+  --color-brand-hover: #4a22e6;
+  --color-danger-hover: #c73d3d;
+  --color-danger-tint: #fff6f6;
+  --color-error-strong: #9c2226;
+  --color-warning-bg: #fff4e5;
+  --color-success-bg: #eafaf0;
+  --color-success-strong: #1a9e58;
+  --color-live-bg: #ffebeb;
+
+  /* Overlays */
+  --color-scrim: #18171d73;
+  --color-scrim-light: #18171d38;
+  --color-scrim-white: #ffffff2b;
+  --color-overlay-light: #ffffffcc;
+  --color-overlay-frosted: #ffffff80;
+
+  /* Calls stat cards */
+  --color-stat-border: #ededed;
+  --color-stat-surface: #f5f5f5;
+  --color-stat-label: #757575;
+  --color-stat-hint: #929292;
+  --color-stat-positive: #339933;
+  --color-stat-icon-bg: #e5deeb;
+  --color-stat-icon: #613584;
+
+  /* Creator website preview (3g) */
+  --color-site-tile: #d0cecb;
+  --color-site-media: #242429;
+  --color-site-new-bg: #e6ecff;
+  --color-site-new: #3753ca;
+  --color-site-ppv-bg: #fce9e9;
+  --color-site-live-dot: #ff6666;
+  --color-site-event-end: #1f192f;
+
+  --color-lofi-ink: #000100;
+
+  --radius-sm: 8px;
+
+  --shadow-md: 0px 4px 12px 0px #00000014;
+  --shadow-card: 0px 4px 16px 0px #0000000f;
+  --shadow-modal: 0px 12px 40px 0px #00000040;
+  --shadow-browser: 0px 8px 24px 0px #00000014;
+  --shadow-popover: 0px 8px 24px 0px #00000024;
+  --shadow-popover-md: 0px 8px 24px 0px #00000029;
+  --shadow-dialog: 0px 8px 24px 0px #00000033;
+  --shadow-toast: 0px 8px 24px 0px #00000040;
+  --shadow-notification: 0px 12px 32px 0px #0000002e;
+  --shadow-panel: -8px 0px 32px 0px #00000029;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-geist);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3g preview scrollbar: 9px #d9d9d9 track, 7px #8a8a94 thumb */
+.site-scroll::-webkit-scrollbar {
+  width: 9px;
+}
+.site-scroll::-webkit-scrollbar-track {
+  background: #d9d9d9;
+  border-radius: 100px;
+}
+.site-scroll::-webkit-scrollbar-thumb {
+  background: #8a8a94;
+  border-radius: 100px;
+  border: 1px solid #d9d9d9;
+}
+
+input::placeholder {
+  color: var(--color-text-tertiary);
+  opacity: 1;
+}
